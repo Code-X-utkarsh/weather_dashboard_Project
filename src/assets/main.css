@@ -1,0 +1,32 @@
+:root {
+  --bg-dark: #202124; /* Google's dark background color */
+  --text-light: #e8eaed;
+  --text-muted: #9aa0a6;
+  --card-bg: #3c4043;
+  --accent-color: #8ab4f8; /* A nice light blue for accents */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  font-family: 'Roboto', 'Segoe UI', Tahoma, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Scrollbar styling for the forecast list */
+::-webkit-scrollbar {
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--card-bg);
+  border-radius: 4px;
+}
